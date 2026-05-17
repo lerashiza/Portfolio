@@ -100,6 +100,45 @@ nav a { color: #000; text-decoration: none; }
 }
 .exp-text b { font-weight: 600; }
 
+
+/* ── Works section ───────────────────────────────── */
+.divider { height: 0.5px; background: rgba(0,0,0,0.15); margin: 56px 0 44px; }
+
+.works-section { display: flex; gap: 0; }
+
+.work-card {
+  display: flex;
+  flex-direction: column;
+  gap: 23px;
+  width: 310px;
+}
+
+.work-scene {
+  position: relative;
+  width: 310px;
+  height: 269px;
+  overflow: visible;
+}
+.work-scene img { position: absolute; display: block; }
+
+/* SVG positions: rotation/shadow/border baked into each SVG */
+.ws-folder-back { width: 253px; height: 244px; left: 24px;  top: 50px; }
+.ws-cover        { width:  83px; height:  83px; left: 57px;  top: 19px; }
+.ws-tablet       { width: 210px; height: 169px; left: -14px; top: 38px; }
+.ws-tablet2      { width: 191px; height: 186px; left: 117px; top: 59px; }
+.ws-folder       { width: 256px; height: 173px; left: 22px;  top: 108px; }
+.ws-pill         { width: 167px; height: 127px; left: 109px; top: -24px; }
+
+.work-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  text-align: center;
+  font-variation-settings: 'wdth' 100;
+}
+.work-title { font-size: 20px; font-weight: 500; color: #000; line-height: 1.4; width: 177px; }
+.work-meta  { font-size: 16px; font-weight: 500; color: rgba(60,60,67,0.6); line-height: 1.4; }
 </style>
 
 <div class="pg">
@@ -143,5 +182,24 @@ nav a { color: #000; text-decoration: none; }
           <span class="exp-text"><b>Delivery Club</b> – Food delivery</span>
         </div>
       </div>      </div>
+    
+  <div class="divider"></div>
+  <div class="works-section">
+    <div class="work-card">
+      <div class="work-scene">
+        <!-- z: folder_back → cover → tablet → tablet2 → folder → pill -->
+        <img class="ws-folder-back" src="assets/folder_back.svg" alt="">
+        <img class="ws-cover"       src="assets/cover.svg"       alt="">
+        <img class="ws-tablet"      src="assets/tablet.svg"      alt="">
+        <img class="ws-tablet2"     src="assets/tablet2.svg"     alt="">
+        <img class="ws-folder"      src="assets/folder.svg"      alt="">
+        <img class="ws-pill"        src="assets/pill.svg"        alt="">
+      </div>
+      <div class="work-info">
+        <div class="work-title">Music Experience on Smart Devices</div>
+        <div class="work-meta">2025 Lead Product Designer</div>
+      </div>
     </div>
+  </div>
+</div>
   </div>
