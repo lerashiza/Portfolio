@@ -3,19 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Valeriia Zuikova — Lead Product Designer</title>
+  <title>Valeriia Zuikova — Senior Product Designer</title>
   <link rel="stylesheet" href="styles/main.css">
 </head>
 <body>
   <div class="pg">
+    <div class="intro-section">
     <nav>
       <span>Valeriia Zuikova</span>
-      <a href="#">Linkedin</a>
+      <a class="nav-link" href="https://www.linkedin.com/in/lera-zuikova/" target="_blank">Linkedin</a>
     </nav>
 
     <div class="header">
       <div class="h1-wrap">
-        <div class="line1">Lead product designer</div>
+        <div class="line1">Senior product designer</div>
         <div class="line2">building AI-powered&#10;devices</div>
 
         <div class="icon-tv-line" style="gap:0">
@@ -37,41 +38,50 @@
         <div class="exp-row">
           <div class="exp-item" style="gap:4px">
             <img class="exp-logo" src="images/alice-logo.png" alt="Yandex Alice">
-            <span class="exp-text"><b>Yandex Alice</b> – Smart devices with an AI assistant</span>
+            <span class="exp-text"><a class="exp-link" href="https://alice.yandex.ru/station" target="_blank">Yandex Alice</a> – Smart devices with an AI assistant</span>
           </div>
           <div class="exp-item" style="gap:8px">
             <img class="exp-logo" src="images/tbank-logo.png" alt="Tinkoff">
-            <span class="exp-text"><b>Tinkoff</b> – Digital bank</span>
+            <span class="exp-text"><a class="exp-link" href="https://www.tbank.ru/" target="_blank">Tinkoff</a> – Digital bank</span>
           </div>
           <div class="exp-item" style="gap:8px">
             <img class="exp-logo" src="images/dc-logo.png" alt="Delivery Club">
-            <span class="exp-text"><b>Delivery Club</b> – Food delivery</span>
+            <span class="exp-text"><a class="exp-link" href="https://market-delivery.yandex.ru" target="_blank">Delivery Club</a> – Food delivery</span>
           </div>
         </div>
       </div>
     </div>
-
-    <div class="divider"></div>
+    </div>
 
     <div class="works-section">
       <div class="work-card">
-        <a href="projects/music/">
-          <div class="work-scene">
-            <img class="ws-folder-back" src="assets/folder_back.svg" alt="">
-            <img class="ws-cover"       src="assets/cover.svg"       alt="">
-            <img class="ws-tablet"      src="assets/tablet.svg"      alt="">
-            <img class="ws-tablet2"     src="assets/tablet2.svg"     alt="">
-            <img class="ws-folder"      src="assets/folder.svg"      alt="">
-            <img class="ws-pill"        src="assets/pill.svg"        alt="">
+        <div class="work-inner">
+          <a href="projects/music/">
+            <div class="work-scene">
+              <img class="ws-folder-back" src="assets/folder_back.svg" alt="">
+              <img class="ws-cover"       src="assets/cover.svg"       alt="">
+              <img class="ws-tablet"      src="assets/tablet.svg"      alt="">
+              <img class="ws-tablet2"     src="assets/tablet2.svg"     alt="">
+              <img class="ws-folder"      src="assets/folder.svg"      alt="">
+              <img class="ws-pill"        src="assets/pill.svg"        alt="">
+            </div>
+          </a>
+          <div class="work-info">
+            <div class="work-title">Music Experience on Smart Devices</div>
+            <div class="work-meta">2025 Senior Product Designer</div>
           </div>
-        </a>
-        <div class="work-info">
-          <div class="work-title">Music Experience on Smart Devices</div>
-          <div class="work-meta">2025 Lead Product Designer</div>
         </div>
       </div>
     </div>
 
   </div>
+
+  <script>
+    const intro = document.querySelector('.intro-section');
+
+    window.addEventListener('scroll', () => {
+      intro.style.transform = `translateY(${window.scrollY * 0.2}px)`;
+    }, { passive: true });
+  </script>
 </body>
 </html>
