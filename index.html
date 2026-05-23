@@ -77,11 +77,29 @@
   </div>
 
   <script>
-    const intro = document.querySelector('.intro-section');
+    const card = document.querySelector('.work-card');
+    const wsEls = document.querySelectorAll('.ws-cover, .ws-tablet, .ws-tablet2, .ws-pill');
 
-    window.addEventListener('scroll', () => {
-      intro.style.transform = `translateY(${window.scrollY * 0.2}px)`;
-    }, { passive: true });
+    function restartScrollAnimation() {
+      card.classList.remove('is-hovered');
+      wsEls.forEach(el => el.style.transition = 'none');
+      card.classList.remove('is-visible');
+      card.offsetHeight;
+      wsEls.forEach(el => el.style.transition = '');
+      card.classList.add('is-visible');
+    }
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) restartScrollAnimation();
+        else card.classList.remove('is-visible');
+      });
+    }, { threshold: 0.2 });
+    observer.observe(card);
+
+    card.addEventListener('mouseenter', () => card.classList.add('is-hovered'));
+    card.addEventListener('mouseleave', () => card.classList.remove('is-hovered'));
   </script>
+
 </body>
 </html>

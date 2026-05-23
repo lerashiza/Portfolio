@@ -68,7 +68,6 @@ nav a { color: #000; text-decoration: none; }
   position: relative;
   max-width: 1040px;
   margin: 0 auto;
-  min-height: 600px;
 }
 
 .h1-wrap {
@@ -168,7 +167,7 @@ nav a { color: #000; text-decoration: none; }
 }
 .exp-link:hover::after { width: 100%; }
 
-.works-section { display: flex; align-items: center; min-height: 745px; padding-top: 60px; }
+.works-section { display: flex; padding-top: 280px; padding-bottom: 200px; }
 
 .work-card {
   width: 310px;
@@ -187,6 +186,22 @@ nav a { color: #000; text-decoration: none; }
   overflow: visible;
 }
 .work-scene img { position: absolute; display: block; }
+
+/* начальные позиции (сжатое состояние) */
+.ws-cover   { transform: translate(-19px, -37px) rotate(-9.5deg); transition: transform 0.45s cubic-bezier(0.25, 0, 0.2, 1); }
+.ws-tablet  { transform: translateY(-25px) rotate(-9.5deg);        transition: transform 0.45s cubic-bezier(0.25, 0, 0.2, 1); }
+.ws-tablet2 { transform: translate(-7px, -37px) rotate(10deg);     transition: transform 0.45s cubic-bezier(0.25, 0, 0.2, 1); }
+.ws-pill    { transform: translateY(-20px);                        transition: transform 0.4s  cubic-bezier(0.25, 0, 0.2, 1); }
+
+.work-card.is-visible .ws-cover,
+.work-card.is-visible .ws-tablet,
+.work-card.is-visible .ws-tablet2,
+.work-card.is-visible .ws-pill { transform: none; }
+
+.work-card.is-hovered .ws-cover   { transform: translateY(-10px) rotate(-3.5deg); }
+.work-card.is-hovered .ws-tablet  { transform: translateY(-10px) rotate(-2.5deg); }
+.work-card.is-hovered .ws-tablet2 { transform: translateY(-10px) rotate(3.5deg); }
+.work-card.is-hovered .ws-pill    { transform: translateY(-10px) rotate(2.5deg); }
 
 .ws-folder-back { width: 253px; height: 244px; left: 24px;  top: 50px; }
 .ws-cover        { width:  83px; height:  83px; left: 57px;  top: 19px; }
